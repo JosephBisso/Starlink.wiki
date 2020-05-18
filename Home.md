@@ -1,10 +1,10 @@
-﻿# [Projektname]
+# Covisualizer
 
 ### Kurzbeschreibung des Projekts
 [Hier soll eine Kurzbeschreibung des Projekts erfolgen.]
 
 ### Gruppenmitglieder
-[Vorname Name]  
+David Siegmund  
 [Vorname Name]  
 [Vorname Name]  
 [Vorname Name]  
