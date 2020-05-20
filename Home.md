@@ -1,10 +1,10 @@
 # Covisualizer
 
 ### Kurzbeschreibung des Projekts
-[Hier soll eine Kurzbeschreibung des Projekts erfolgen.]
+Tool zur Sammlung und Visualisierung von Covid-19-Infektionszahlen
 
 ### Gruppenmitglieder
 David Siegmund  
-[Vorname Name]  
+Klemens Köring
 [Vorname Name]  
 [Vorname Name]  
