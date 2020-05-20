@@ -6,5 +6,5 @@ Tool zur Sammlung und Visualisierung von Covid-19-Infektionszahlen
 ### Gruppenmitglieder
 David Siegmund  
 Klemens Köring  
-Toni Hamann 
+Toni Hamann  
 [Vorname Name]  
