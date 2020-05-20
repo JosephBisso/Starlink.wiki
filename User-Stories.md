@@ -1,4 +1,4 @@
-## User Story 1 ([David Siegmund])
+## User Story 1 (David Siegmund)
 
 Als Wissenschaftler benötige ich die tagesaktuellen Infektions- und Sterbezahlen von Covid-19 und möchte diese, um Zeit zu sparen, automatisch herunterladen.
 
