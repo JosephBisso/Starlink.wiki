@@ -9,16 +9,16 @@ Als Wissenschaftler benötige ich die tagesaktuellen Infektions- und Sterbezahle
 * Z1.3: Die Serverdaten werden nach den Kriterien des Users gefiltert.  
 * Z1.4: Gefilterte Daten werden tabellarisch zwischengespeichtert.  
 
-## User Story 2 ([Vorname Nachname])
+## User Story 2 (Joseph Loic Bisso-Bi-Ela)
 
-[als Entwickler möchte Daten in einer Datenbank sammeln und einbetten, damit sie langfristig gespeichert und für die Weiternutzung organisiert und sortiert sind.]
+Als Entwickler möchte Daten in einer Datenbank sammeln und einbetten, damit sie langfristig gespeichert und für die Weiternutzung organisiert und sortiert sind.
 
 ### Zielkriterien
 
-* Z2.1: [Eine Datenbank erstellen]
-* Z2.2: [Die Datenbank ins Programm einbetten, um die Daten zu manipulieren]
-* Z2.3: [Die gesammelten Daten in die Datenbank einfügen (Auto-Synchronisierung)]
-* Z2.4: [Die in die Datenbank eingefügten Daten im Programm und tabellarisch ausgeben]
+* Z2.1: Eine Datenbank erstellen.
+* Z2.2: Die Datenbank ins Programm einbetten, um die Daten zu manipulieren.
+* Z2.3: Die gesammelten Daten in die Datenbank einfügen (Auto-Synchronisierung).
+* Z2.4: Die in die Datenbank eingefügten Daten im Programm und tabellarisch ausgeben.
 
 ## User Story 3 ([Vorname Nachname])
 
