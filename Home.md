@@ -7,4 +7,4 @@ Tool zur Sammlung und Visualisierung von Covid-19-Infektionszahlen
 David Siegmund  
 Klemens Köring  
 Toni Hamann  
-[Vorname Name]  
+Joseph Loic Bisso-Bi-Ela
