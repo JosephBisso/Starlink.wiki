@@ -11,14 +11,14 @@
 
 ## User Story 2 ([Vorname Nachname])
 
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
+[als Entwickler möchte Daten in einer Datenbank sammeln und einbetten, damit sie langfristig gespeichert und für die Weiternutzung organisiert und sortiert sind.]
 
 ### Zielkriterien
 
-* Z2.1: [...]
-* Z2.2: [...]
-* Z2.3: [...]
-* Z2.4: [...]
+* Z2.1: [Eine Datenbank erstellen]
+* Z2.2: [Die Datenbank ins Programm einbetten, um die Daten zu manipulieren]
+* Z2.3: [Die gesammelten Daten in die Datenbank einfügen (Auto-Synchronisierung)]
+* Z2.4: [Die in die Datenbank eingefügten Daten im Programm und tabellarisch ausgeben]
 
 ## User Story 3 ([Vorname Nachname])
 
