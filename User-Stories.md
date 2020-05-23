@@ -20,24 +20,25 @@ Als Entwickler möchte Daten in einer Datenbank sammeln und einbetten, damit sie
 * Z2.3: Die gesammelten Daten in die Datenbank einfügen (Auto-Synchronisierung).
 * Z2.4: Die in die Datenbank eingefügten Daten im Programm und tabellarisch ausgeben.
 
-## User Story 3 ([Vorname Nachname])
+## User Story 3 (Toni Hamann)
 
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
-
-### Zielkriterien
-
-* Z3.1: [...]
-* Z3.2: [...]
-* Z3.3: [...]
-* Z3.4: [...]
-
-## User Story 4 ([Vorname Nachname])
-
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
+Als Journalist möchte ich die  tagesaktuellen Daten visualisieren um den Leser diese als Grafik zur Verfügung zu stellen. Dies ist eine Hilfe zur schnelleren Erstellung von altbekannten Grafiken.
 
 ### Zielkriterien
 
-* Z4.1: [...]
-* Z4.2: [...]
-* Z4.3: [...]
-* Z4.4: [...]
+* Z3.1: Daten werden aus einem Datensatz abgefragt.
+* Z3.2: Berechnung von mindestens zwei Kennzahlen aus den gegebenen Daten.
+* Z3.3: Erstellung einer interaktiven geographischen Übersichtskarte.
+* Z3.4: Einbetten der Daten in die Grafik.
+
+
+## User Story 4 (Klemens Körnig)
+
+Als politisch interessierter Mensch möchte ich die zeitliche Entwicklung der Ausbreitung verfolgen und vergleichen, um ein verbessertes generelles Bild zu erlangen sowie die Antworten der verschiedenen Regierungen zu bewerten.
+
+### Zielkriterien
+
+* Z4.1: Abrufung von Datensätze aus der zuvor erstellten Datenbank.
+* Z4.2: Auftragen der Daten über einen Zeitstrahl und Berechnung von Kennzahlen (Neuinfektionen pro 100.000 Einwohner) über einen Zeitraum von 7 Tagen. 
+* Z4.3: Visualisierung von einzelnen Datensträngen in einem geeigneten Diagramm.
+* Z4.4: Gegenüberstellung zweier oder mehrer Datensätze über eine Grafik.
