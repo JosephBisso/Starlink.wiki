@@ -21,7 +21,7 @@
 * **[A3.1.3]**: [Formulierung der Aufgabe A3.1.3] (Abhängigkeiten: [A3.1.2])
 * [...]
 #### David Siegmund:
-* **[A0.0.1]**: [Formulierung der Aufgabe A0.0.1] (Abhängigkeiten: [nicht vorhanden])
+* **A1.2.1**: Automatisch Daten aus dem Internet herunterladen (Abhängigkeiten: [nicht vorhanden])
 * **[A0.0.2]**: [Formulierung der Aufgabe A0.0.2] (Abhängigkeiten: [nicht vorhanden])
 * **[A0.0.3]**: [Formulierung der Aufgabe A0.0.3] (Abhängigkeiten: [nicht vorhanden])
 * [...]
