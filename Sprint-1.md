@@ -7,20 +7,20 @@
 > **Aufgabennummerierung:**   A.`Userstory`.`Zielkriterium`.`Aufgabennummer`
 
 ### Anwesende Gruppenmitglieder 
-#### [Vorname Nachname]:
-* **[A1.1.1]**: [Formulierung der Aufgabe A1.1.1] (Abhängigkeiten: [nicht vorhanden])
+#### Toni Hamann:
+* **A3.3.1**: Erstellung der interaktiven Übersichtskarte (Abhängigkeiten: [nicht vorhanden])
 * **[A1.1.2]**: [Formulierung der Aufgabe A1.1.2] (Abhängigkeiten: [A1.1.1])
 * [...]
-#### [Vorname Nachname]:
-* **[A2.1.1]**: [Formulierung der Aufgabe A2.1.1] (Abhängigkeiten: [nicht vorhanden])
+#### Klemens Körnig:
+* **A4.3.1**: Erstellung einer Zeitstrahlmaske (Abhängigkeiten: [nicht vorhanden])
 * **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
 * [...]
-#### [Vorname Nachname]:
-* **[A3.1.1]**: [Formulierung der Aufgabe A3.1.1] (Abhängigkeiten: [nicht vorhanden)
+#### Joseph Loic Bisso-Bi-Ela:
+* **A2.1.1**: Erstellung einer geeigneten Datenbank (Abhängigkeiten: [nicht vorhanden])
 * **[A3.1.2]**: [Formulierung der Aufgabe A3.1.2] (Abhängigkeiten: [A3.1.1])
 * **[A3.1.3]**: [Formulierung der Aufgabe A3.1.3] (Abhängigkeiten: [A3.1.2])
 * [...]
-#### [Vorname Nachname]:
+#### David Siegmund:
 * **[A0.0.1]**: [Formulierung der Aufgabe A0.0.1] (Abhängigkeiten: [nicht vorhanden])
 * **[A0.0.2]**: [Formulierung der Aufgabe A0.0.2] (Abhängigkeiten: [nicht vorhanden])
 * **[A0.0.3]**: [Formulierung der Aufgabe A0.0.3] (Abhängigkeiten: [nicht vorhanden])
