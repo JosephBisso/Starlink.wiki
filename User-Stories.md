@@ -15,10 +15,10 @@ Als Entwickler möchte Daten in einer Datenbank sammeln und einbetten, damit sie
 
 ### Zielkriterien
 
-* Z2.1: Eine Datenbank erstellen.
-* Z2.2: Die Datenbank ins Programm einbetten, um die Daten zu manipulieren.
-* Z2.3: Die gesammelten Daten in die Datenbank einfügen (Auto-Synchronisierung).
-* Z2.4: Die in die Datenbank eingefügten Daten im Programm und tabellarisch ausgeben.
+* Z2.1: Die heruntergeladene Datenbank auf die nötigen Daten reduzieren, um die Suchzeit zu minimieren.
+* Z2.2: Die reduzierte Datenbank ins Programm einbetten, um die Daten zu manipulieren.
+* Z2.3: Die reduzierte Datenbank sowohl bei jedem Programmstart (auto-synchronisierung) als auch manuell aktualisieren.
+* Z2.4: Einige von in die reduzierte Datenbank eingefügten Daten im Programm als Vorschau tabellarisch darstellen.
 
 ## User Story 3 (Toni Hamann)
 
