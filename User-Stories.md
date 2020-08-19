@@ -11,7 +11,7 @@ Als Wissenschaftler benötige ich die tagesaktuellen Infektions- und Sterbezahle
 
 ## User Story 2 (Joseph Loic Bisso-Bi-Ela)
 
-Als Entwickler möchte Daten in einer Datenbank sammeln und einbetten, damit sie langfristig gespeichert und für die Weiternutzung organisiert und sortiert sind.
+Als Entwickler möchte ich Daten in einer Datenbank sammeln und im Programm einbetten, damit sie langfristig gespeichert und für die Weiternutzung organisiert und sortiert sind.
 
 ### Zielkriterien
 

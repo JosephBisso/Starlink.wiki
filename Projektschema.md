@@ -3,4 +3,4 @@
 > Bild oder Link hinzufügen. Das Schema muss sich entweder im
 > Projekt-Wiki oder im Projekt-Code-Repo befinden.
 
-[[/img/platzhalter.png|PlatzhalterProjektschema]]
+[[/img/Projektschema.png|Projektschema Covisualizer]]
