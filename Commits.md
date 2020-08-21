@@ -1,4 +1,4 @@
-﻿## Zu bewertende Commits:
+## Zu bewertende Commits:
 
 ### [Vorname Nachname]:
 
@@ -40,16 +40,17 @@
 * [Revisionsnummer - Commit 9]
 * [Revisionsnummer - Commit 10]
 
-### [Vorname Nachname]:
+### Klemens Köring:
 
-* [Revisionsnummer - Commit 1]
-* [Revisionsnummer - Commit 2]
-* [Revisionsnummer - Commit 3]
-* [Revisionsnummer - Commit 4]
-* [Revisionsnummer - Commit 5]
-* [Revisionsnummer - Commit 6]
-* [Revisionsnummer - Commit 7]
-* [Revisionsnummer - Commit 8]
-* [Revisionsnummer - Commit 9]
-* [Revisionsnummer - Commit 10]
+* [1](https://github.comTuBSAPISS2020/pm-starlink/commit/e5a66ba084f000afe49deb15ea67a4e81e9f7c10)- e5a66ba084f000afe49deb15ea67a4e81e9f7c10 - BarCharts eingefügt für ein Teil der Länder
+* [2](https://github.comTuBSAPISS2020/pm-starlink/commit/df6dc664fb28a6fda9cb5a8f80e9e565557fda5e)- df6dc664fb28a6fda9cb5a8f80e9e565557fda5e - Anpassung von Albanien und Änderung der UI der Layouts 
+* [3](https://github.comTuBSAPISS2020/pm-starlink/commit/5ccca41de092edfc8eef5fd3748163947ff53dcc)- 5ccca41de092edfc8eef5fd3748163947ff53dcc - Einfügen der restlichen BarCharts
+* [4](https://github.comTuBSAPISS2020/pm-starlink/commit/0b8bcf3f8480d28eafc853c59d8f30de478be0b0)- 0b8bcf3f8480d28eafc853c59d8f30de478be0b0 - Fehlerbehebung bei Polen (Länderkürzel aktualisiert)
+* [5](https://github.comTuBSAPISS2020/pm-starlink/commit/b95b2c14f16c9de71b953456d49aac6bc762f818)- b95b2c14f16c9de71b953456d49aac6bc762f818 - Graph&Kalendar. Graphen wurden eingefügt und UIs aktualisiert
+* [6](https://github.comTuBSAPISS2020/pm-starlink/commit/22b1c504d3f4356aa2aa99c0311f189b6632d1d0)- 22b1c504d3f4356aa2aa99c0311f189b6632d1d0 - Lineare und logarithmische Skalierung eingefügt
+* [7](https://github.comTuBSAPISS2020/pm-starlink/commit/945c9e7b20501871fcc899ed95e3ad83e1b2c89d)- 945c9e7b20501871fcc899ed95e3ad83e1b2c89d - BarChart geteilt in zwei Tabs für Infizierte und Tode
+* [8](https://github.comTuBSAPISS2020/pm-starlink/commit/e6b614e2508bc426d5da0d9a3385bafdd4e1832a)- e6b614e2508bc426d5da0d9a3385bafdd4e1832a - Quellcode geordnet (übersichtlicher)
+* [9](https://github.comTuBSAPISS2020/pm-starlink/commit/31ec974942cefd628c0a8ed0561cc75d7a43dc5a)- 31ec974942cefd628c0a8ed0561cc75d7a43dc5a - Änderungen an die Länder angepasst
+* [10](https://github.comTuBSAPISS2020/pm-starlink/commit/4c971df2d1921d84225f5321740137cccafbc9b3)- 4c971df2d1921d84225f5321740137cccafbc9b3 - Textanpassungen: Tote zu Tode umgeschrieben für Einheitlichkeit 
+
 
