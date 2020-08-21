@@ -1,4 +1,4 @@
-﻿## [Vorname Nachname]
+## [Vorname Nachname]
 **[Funktionsname]** - [[Link zur Funktion auf GitHub]](github.com/TUBSAPISS2019/pm-...)
 
 ## Joseph Loic Bisso-Bi-Ela
@@ -7,6 +7,6 @@
 ## [Vorname Nachname]
 **[Funktionsname]** - [[Link zur Funktion auf GitHub]](github.com/TUBSAPISS2019/pm-...)
 
-## [Vorname Nachname]
+## Klemens Köring
 
 **[Funktionsname]** - [[Link zur Funktion auf GitHub]](github.com/TUBSAPISS2019/pm-...)

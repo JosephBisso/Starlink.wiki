@@ -39,6 +39,6 @@ Als politisch interessierter Mensch möchte ich die zeitliche Entwicklung der Au
 ### Zielkriterien
 
 * Z4.1: Abrufung von Datensätze aus der zuvor erstellten Datenbank.
-* Z4.2: Auftragen der Daten über einen Zeitstrahl und Berechnung von Kennzahlen (Neuinfektionen pro 100.000 Einwohner) über einen Zeitraum von 7 Tagen. 
-* Z4.3: Visualisierung von einzelnen Datensträngen in einem geeigneten Diagramm.
-* Z4.4: Gegenüberstellung zweier oder mehrer Datensätze über eine Grafik.
+* Z4.2: Visualisierung von Datensträngen in einem Balkendiagramm
+* Z4.3: Eine monatliche Darstellung der Infizierten und Tode durch Graphen
+* Z4.4: Darstellung der Infizierten pro 100.000 Einwohner
