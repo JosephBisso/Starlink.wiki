@@ -22,14 +22,15 @@ Als Entwickler möchte ich Daten in einer Datenbank sammeln und im Programm einb
 
 ## User Story 3 (Toni Hamann)
 
-Als Journalist möchte ich die  tagesaktuellen Daten visualisieren um den Leser diese als Grafik zur Verfügung zu stellen. Dies ist eine Hilfe zur schnelleren Erstellung von altbekannten Grafiken.
+Als Journalist möchte ich die  tagesaktuellen Daten visualisieren um dem Leser diese als Tabelle zur Verfügung zu stellen. Dies ist eine Hilfe zur Erfassung von Daten.
 
 ### Zielkriterien
 
-* Z3.1: Daten werden aus einem Datensatz abgefragt.
-* Z3.2: Berechnung von mindestens zwei Kennzahlen aus den gegebenen Daten.
-* Z3.3: Erstellung einer interaktiven geographischen Übersichtskarte.
-* Z3.4: Einbetten der Daten in die Grafik.
+* Z3.1 Erstellung einer interaktiven geographischen Übersichtskarte
+* Z3.2 Erstellung zusätzlicher Fenster für genauere Informationen zu allen Ländern
+* Z3.3 Einfügen einer Kalenderfunktion für ein übersichtlicheres Auswählen der Daten
+* Z3.4 Ausrechnen des 7-Tage Durchschnitts der infizierten Menschen
+
 
 
 ## User Story 4 (Klemens Körnig)
