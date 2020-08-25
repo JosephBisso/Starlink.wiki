@@ -27,18 +27,19 @@
 * [10](https://github.com/TUBSAPISS2020/pm-starlink/commit/2d1cd54244117fa6ccdf9ce9af4e6922b4aa9b01)- 2d1cd54244117fa6ccdf9ce9af4e6922b4aa9b01 - Label auf der X-Achse geändert
 
 
-### [Vorname Nachname]:
+### [Toni Hamann]:
 
-* [Revisionsnummer - Commit 1]
-* [Revisionsnummer - Commit 2]
-* [Revisionsnummer - Commit 3]
-* [Revisionsnummer - Commit 4]
-* [Revisionsnummer - Commit 5]
-* [Revisionsnummer - Commit 6]
-* [Revisionsnummer - Commit 7]
-* [Revisionsnummer - Commit 8]
-* [Revisionsnummer - Commit 9]
-* [Revisionsnummer - Commit 10]
+* [1](https://github.com/TUBSAPISS2020/pm-starlink/commit/727b58093db7ac0f51fb9d5d327b23f126d95bff)- 727b58093db7ac0f51fb9d5d327b23f126d95bff - Einfügen einer Methode zur Berechnung zur Berechnung eines 7 Tage Durchschnitts
+* [2](https://github.com/TUBSAPISS2020/pm-starlink/commit/203629915129bc4bb0297c2d138939d888b38334)- 203629915129bc4bb0297c2d138939d888b38334 - Anpassung der Größe der Karte auf eine geringere Auflösung
+* [3](https://github.com/TUBSAPISS2020/pm-starlink/commit/9f316802eb92fa451734d7eeadaaa4bae11f76ad)- 9f316802eb92fa451734d7eeadaaa4bae11f76ad - Anpassung der Anordnung der Daten in den Ui Dateien
+* [4](https://github.com/TUBSAPISS2020/pm-starlink/commit/ada7c5ac1c18113a26036dc416707eac001109cf)- ada7c5ac1c18113a26036dc416707eac001109cf - Korrektur von Rechtschreibfehlern in den Ui-Dateien
+* [5](https://github.com/TUBSAPISS2020/pm-starlink/commit/88cbfbedbb1d192e7168c0b2ffbe29db2a98a1e0)- 88cbfbedbb1d192e7168c0b2ffbe29db2a98a1e0 - Einfügen von Kommentaren bei der 7Tage Funktion
+* [6](https://github.com/TUBSAPISS2020/pm-starlink/commit/a2aaac93f0f6aebf23634749ce2fbf81328eaf5f)- a2aaac93f0f6aebf23634749ce2fbf81328eaf5f - Änderung des Bildes der Landkarte
+* [7](https://github.com/TUBSAPISS2020/pm-starlink/commit/6ae0f10ca8d6d3ea771921715fa763b0e91c2259)- 6ae0f10ca8d6d3ea771921715fa763b0e91c2259 - Einfügen der vergessenen Header, Cpp und Ui Datei von Bosnien
+* [8](https://github.com/TUBSAPISS2020/pm-starlink/commit/3ecb636264e109b854f052c58877a2cdbfaddae5)- 3ecb636264e109b854f052c58877a2cdbfaddae5 - Änderung des Wortes "Anwenden" in "Apply"
+* [9](https://github.com/TUBSAPISS2020/pm-starlink/commit/b14c588b9893b449d5e226432abb9fd715ec5232)- b14c588b9893b449d5e226432abb9fd715ec5232 - Erweitern der 7Tage-Durchschnitt Methode auf alle Länder
+* [10](https://github.com/TUBSAPISS2020/pm-starlink/commit/8137677cb95354792cc286c562f2811c30c23617)- 8137677cb95354792cc286c562f2811c30c23617 - Einfuegen der Kalenderfunktion bei allen Länder
+
 
 ### Klemens Köring:
 
