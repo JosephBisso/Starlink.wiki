@@ -42,7 +42,7 @@
 
 ### Klemens Köring:
 
-* [1](https://github.comTuBSAPISS2020/pm-starlink/commit/e5a66ba084f000afe49deb15ea67a4e81e9f7c10)- e5a66ba084f000afe49deb15ea67a4e81e9f7c10 - BarCharts eingefügt für ein Teil der Länder
+* [1](https://github.comTuBSAPISS2020/pm-starlink/commit/3c28def6bb190b8d84f6320217d3fd687b469d43)- 3c28def6bb190b8d84f6320217d3fd687b469d43 - Einfügen einer neuen Funktion des Wertes für die Infizierten pro 100.000 Einwohner
 * [2](https://github.comTuBSAPISS2020/pm-starlink/commit/df6dc664fb28a6fda9cb5a8f80e9e565557fda5e)- df6dc664fb28a6fda9cb5a8f80e9e565557fda5e - Anpassung von Albanien und Änderung der UI der Layouts 
 * [3](https://github.comTuBSAPISS2020/pm-starlink/commit/5ccca41de092edfc8eef5fd3748163947ff53dcc)- 5ccca41de092edfc8eef5fd3748163947ff53dcc - Einfügen der restlichen BarCharts
 * [4](https://github.comTuBSAPISS2020/pm-starlink/commit/0b8bcf3f8480d28eafc853c59d8f30de478be0b0)- 0b8bcf3f8480d28eafc853c59d8f30de478be0b0 - Fehlerbehebung bei Polen (Länderkürzel aktualisiert)
