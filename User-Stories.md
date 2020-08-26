@@ -16,7 +16,7 @@ Als Entwickler möchte ich Daten in einer Datenbank sammeln und im Programm einb
 ### Zielkriterien
 
 * Z2.1: Die heruntergeladene Datenbank auf die nötigen Daten reduzieren, um die Suchzeit zu minimieren.
-* Z2.2: Die reduzierte Datenbank ins Programm einbetten, um die Daten zu manipulieren.
+* Z2.2: Die reduzierte Datenbank ins Programm einbetten, um die Daten zu manipulieren und den Zugriff auf die Datenbank zu ermöglichen.
 * Z2.3: Die reduzierte Datenbank sowohl bei jedem Programmstart (auto-synchronisierung) als auch manuell aktualisieren.
 * Z2.4: Einige von in die reduzierte Datenbank eingefügten Daten im Programm als Vorschau tabellarisch darstellen.
 

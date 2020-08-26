@@ -8,4 +8,4 @@
 
 ***Link: /pdf/Anleitung.pdf***
  
-[[/pdf/Anleitung.pdf|Anleitung Covisualizer]]
+(Anleintung.pdf)[/pdf/Anleitung.pdf]
