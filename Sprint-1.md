@@ -17,8 +17,7 @@
 * **A.2.1.1**: Zu- und Eingriff auf die heruntergeladene Datenbank ermöglichen ***(Abhängigkeiten: A.1.2.1)***
 * **A.2.1.2**: Heruntergeladene Datenabank auf die nötigen Daten reduzieren ***(Abhängigkeiten: A.1.2.1)***
 * **A.2.2.1**: Zu- und Eingriff auf die reduzierte Datenbank ermöglichen ***(Abhängigkeiten: nicht vorhanden)***
-* **A.2.3.1**: Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen **(Abhängigkeiten: A1.1.1)***
-* [...]
+* **A.2.3.1**: Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen ***(Abhängigkeiten: A1.1.1)***
 #### Toni Hamann:
 * **A3.3.1**: Erstellung der interaktiven Übersichtskarte (Abhängigkeiten: [nicht vorhanden])
 * **[A1.1.2]**: [Formulierung der Aufgabe A1.1.2] (Abhängigkeiten: [A1.1.1])
@@ -56,11 +55,11 @@
 * **[Z.1.4]:** [nicht begonnen]
 
 ### User-Story 2 - [in Bearbeitung]
-* **Z.2.1 Heruntergeladene Datenbank reduziert: ** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/b80ff9d4d679dac7745ff416c6bf7120288e8d77#diff-40a01c0c61aea180550ccb8592c7ec84R29-R106)
+* **Z.2.1 Heruntergeladene Datenbank reduziert:** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/b80ff9d4d679dac7745ff416c6bf7120288e8d77#diff-40a01c0c61aea180550ccb8592c7ec84R29-R106)
 * **Z.2.2:** in Bearbeitung
-  * **A.2.2.1: Zugriff auf reduzierte Datenbank: [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/476e2aa91b69ea441e6cef676727a7ee9fd264a5#diff-d6b9503015a0289e680c1d7e1ff6b35f)
+  * **A.2.2.1: Zugriff auf reduzierte Datenbank:** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/476e2aa91b69ea441e6cef676727a7ee9fd264a5#diff-d6b9503015a0289e680c1d7e1ff6b35f)
 * **Z.2.3:** in Bearbeitung
-  * **A2.3.1 Auto-Sychronisieren: ** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/222fbbeed92ad481a8980cf4076d01ba91dd5806#diff-585cfecf0ce15ac75be3038e77e65611R25)
+  * **A2.3.1 Auto-Sychronisieren:** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/222fbbeed92ad481a8980cf4076d01ba91dd5806#diff-585cfecf0ce15ac75be3038e77e65611R25)
 * **Z.2.4:** in bearbeitung
 
 

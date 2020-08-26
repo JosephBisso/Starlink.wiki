@@ -61,7 +61,7 @@
   * **A.2.2.1: Zugriff:** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/476e2aa91b69ea441e6cef676727a7ee9fd264a5#diff-d6b9503015a0289e680c1d7e1ff6b35f)
   * **A.2.2.1: Back-up Datenbank:** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/d911c94e8dfea1fc14054723b9486396eb4f88d2#diff-d6b9503015a0289e680c1d7e1ff6b35f)
 * **Z.2.3: Synchronisieren** Abgeschlossen
-  * **A.2.3.1: Auto-Synchronisieren** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/222fbbeed92ad481a8980cf4076d01ba91dd5806#diff-585cfecf0ce15ac75be3038e77e65611R25)
+  * **A.2.3.1: Auto-Synchronisieren** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/222fbbeed92ad481a8980cf4076d01ba91dd5806#diff-585cfecf0ce15ac75be3038e77e65611R25)
   * **A.2.3.2: Manuelles Synchronisieren** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/a117d6f527e1d80672d22d8661e0842298397d20#diff-40a01c0c61aea180550ccb8592c7ec84R384-R389)
 * **Z.2.4: Datenbankvorschau** [abgeschlossen](a4b65800a9b4ce1a3ec06672522394404ffc0637)
 

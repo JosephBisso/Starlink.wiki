@@ -108,9 +108,9 @@
 ##### Bearbeitet
 * [...]
 ##### Geplant
-*A.2.1.1: Zu- und Eingriff auf die heruntergeladene Datenbank ermöglichen
-*A.2.2.1: Zu- und Eingriff auf die reduzierte Datenbank ermöglichen
-*A.2.3.1: Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen
+* A.2.1.1: Zu- und Eingriff auf die heruntergeladene Datenbank ermöglichen
+* A.2.2.1: Zu- und Eingriff auf die reduzierte Datenbank ermöglichen
+* A.2.3.1: Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen
 
 ## [...]
 
@@ -129,16 +129,16 @@
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
-*A.2.1.1: Zu- und Eingriff auf die heruntergeladene Datenbank ermöglichen
-*A.2.2.0: UI für Aktionen auf die Datenbankerstellen
-*A.2.2.1: Zu- und Eingriff auf die reduzierte Datenbank ermöglichen
-*A.2.3.1: Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen
-*A.2.4.0: UI für den tabellirsichen Vorschau von Datensätzen aus Datenbank erstellen 
+* A.2.1.1: Zu- und Eingriff auf die heruntergeladene Datenbank ermöglichen
+* A.2.2.0: UI für Aktionen auf die Datenbankerstellen
+* A.2.2.1: Zu- und Eingriff auf die reduzierte Datenbank ermöglichen
+* A.2.3.1: Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen
+* A.2.4.0: UI für den tabellirsichen Vorschau von Datensätzen aus Datenbank erstellen 
 ##### Geplant
-*A.2.2.1: Zu- und Eingriff auf reduzierte Datenbank ermöglichen
-*A.2.2.2: Back-up Datenbank erstellen, mit Programm knüpfen und Zugriff darauf ermöglichen
-*A.2.3.1: Manuelle Synchronisierung der reduzierten mit der heruntergeladenen Datenbank gestatten
-*A.2.4.1: Datensätzen aus der Datenbank als Vorschau tabellarisch darstellen
+* A.2.2.1: Zu- und Eingriff auf reduzierte Datenbank ermöglichen
+* A.2.2.2: Back-up Datenbank erstellen, mit Programm knüpfen und Zugriff darauf ermöglichen
+* A.2.3.1: Manuelle Synchronisierung der reduzierten mit der heruntergeladenen Datenbank gestatten
+* A.2.4.1: Datensätzen aus der Datenbank als Vorschau tabellarisch darstellen
 
 
 ### [Vorname Nachname]:
@@ -170,13 +170,13 @@
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
-*A.2.2.1: Zu- und Eingriff auf reduzierte Datenbank ermöglichen
-*A.2.2.2: Back-up Datenbank erstellen, mit Programm knüpfen und Zugriff darauf ermöglichen
-*A.2.3.1: Manuelle Synchronisierung der reduzierten mit der heruntergeladenen Datenbank gestatten
-*A.2.4.1: Datensätzen aus der Datenbank als Vorschau tabellarisch darstellen
+* A.2.2.1: Zu- und Eingriff auf reduzierte Datenbank ermöglichen
+* A.2.2.2: Back-up Datenbank erstellen, mit Programm knüpfen und Zugriff darauf ermöglichen
+* A.2.3.1: Manuelle Synchronisierung der reduzierten mit der heruntergeladenen Datenbank gestatten
+* A.2.4.1: Datensätzen aus der Datenbank als Vorschau tabellarisch darstellen
 ##### Geplant
-*A.2.2.3: Datensätze nach Ländern für Tabellen und andere Weiternutzug bereitstellen
-*A.2.2.4: Datensätze nach Ländern und benutzerdefinierten Kriterien für Graphen und andere Weiternutzung bereitstellen
+* A.2.2.3: Datensätze nach Ländern für Tabellen und andere Weiternutzug bereitstellen
+* A.2.2.4: Datensätze nach Ländern und benutzerdefinierten Kriterien für Graphen und andere Weiternutzung bereitstellen
 ##### Aufgetretene Probleme (optional)
 * Keine Aktualisierung möglich [Bug Report #1](https://github.com/TUBSAPISS2020/pm-starlink/issues/4)
 

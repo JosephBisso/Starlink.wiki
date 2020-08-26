@@ -60,7 +60,7 @@
   * **A.2.2.1: Datensätzen nach Ländern:** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/d9f0942c3bf6fdb95890473ee4c31c75af82dd4f#diff-77a949db343b7994df416883133275f1)
   * **A.2.2.1: Benutzerdefinierte Datensätze:** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/68e0578f50bce12ce4e2cd9e40ef50bdad45af3c#diff-77a949db343b7994df416883133275f1R60-R153)
 * **Z.2.3: Synchronisieren** Abgeschlossen
-  * **A.2.3.1: Auto-Synchronisieren** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/222fbbeed92ad481a8980cf4076d01ba91dd5806#diff-585cfecf0ce15ac75be3038e77e65611R25)
+  * **A.2.3.1: Auto-Synchronisieren** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/222fbbeed92ad481a8980cf4076d01ba91dd5806#diff-585cfecf0ce15ac75be3038e77e65611R25)
   * **A.2.3.2: Manuelles Synchronisieren** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/a117d6f527e1d80672d22d8661e0842298397d20#diff-40a01c0c61aea180550ccb8592c7ec84R384-R389)
 * **Z.2.4: Datenbankvorschau** [abgeschlossen](a4b65800a9b4ce1a3ec06672522394404ffc0637)
 
