@@ -4,10 +4,10 @@ Als Wissenschaftler benötige ich die tagesaktuellen Infektions- und Sterbezahle
 
 ### Zielkriterien
 
-* Z1.1: Serveradresse, Abfragezeitpunkt und Filterkriterien können vom Benutzer in eine Maske eingegeben werden.  
-* Z1.2: Programm lädt anhand dieser Parameter die Serverdaten automatisch herunter.  
-* Z1.3: Die Serverdaten werden nach den Kriterien des Users gefiltert.  
-* Z1.4: Gefilterte Daten werden tabellarisch zwischengespeichtert.  
+* Z1.1: Der Benutzer gibt eine Quell-URL ein, von welcher die Rohdaten bezogen werden. 
+* Z1.2: Die Rohdaten werden per Knopfdruck heruntergeladen.
+* Z1.3: Die Daten werden in einer Datei zwischengespeichert.  
+* Z1.4: Dem Benutzer wird der letzte Stand des Datensatzes ausgegeben. 
 
 ## User Story 2 (Joseph Loic Bisso-Bi-Ela)
 
@@ -16,7 +16,7 @@ Als Entwickler möchte ich Daten in einer Datenbank sammeln und im Programm einb
 ### Zielkriterien
 
 * Z2.1: Die heruntergeladene Datenbank auf die nötigen Daten reduzieren, um die Suchzeit zu minimieren.
-* Z2.2: Die reduzierte Datenbank ins Programm einbetten, um die Daten zu manipulieren.
+* Z2.2: Die reduzierte Datenbank ins Programm einbetten, um die Daten zu manipulieren und den Zugriff auf die Datenbank zu ermöglichen.
 * Z2.3: Die reduzierte Datenbank sowohl bei jedem Programmstart (auto-synchronisierung) als auch manuell aktualisieren.
 * Z2.4: Einige von in die reduzierte Datenbank eingefügten Daten im Programm als Vorschau tabellarisch darstellen.
 
