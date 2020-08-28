@@ -1,4 +1,4 @@
-# Sprintplanung (15/07/2020)
+# Sprintplanung (24/06/2020)
 
 > Die unten angegebenen Abhängigkeiten beschreiben Aufgaben, die
 > abgeschlossen sein müssen, damit die zugeteilte Aufgabe begonnen
