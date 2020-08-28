@@ -4,8 +4,8 @@
 ## Joseph Loic Bisso-Bi-Ela
 **int FillTab (QDate uiDatum, bool skalalinear, QString geoID)** - [https://github.com/TUBSAPISS2020/pm-starlink/blob/master/src/laender.cpp#L60](https://github.com/TUBSAPISS2020/pm-starlink/blob/master/src/laender.cpp#L60)
 
-## [Vorname Nachname]
-**[Funktionsname]** - [[Link zur Funktion auf GitHub]](github.com/TUBSAPISS2019/pm-...)
+## [Toni Hamann]
+**[QString Laender::Fill7TagDurchschnitt (QDate uiDatum, QString geoID)]** - [[https://github.com/TUBSAPISS2020/pm-starlink/blob/master/src/laender.cpp#L189]](https://github.com/TUBSAPISS2020/pm-starlink/blob/master/src/laender.cpp#L189)
 
 ## Klemens Köring
 
