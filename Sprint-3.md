@@ -1,4 +1,4 @@
-# Sprintplanung (29/07/2020)
+# Sprintplanung (31/07/2020)
 
 > Die unten angegebenen Abhängigkeiten beschreiben Aufgaben, die
 > abgeschlossen sein müssen, damit die zugeteilte Aufgabe begonnen
@@ -9,28 +9,28 @@
 ### Anwesende Gruppenmitglieder 
 
 #### David Siegmund:
-* **A1.2.1**: Automatisch Daten aus dem Internet herunterladen (Abhängigkeiten: [nicht vorhanden])
-* **[A0.0.2]**: [Formulierung der Aufgabe A0.0.2] (Abhängigkeiten: [nicht vorhanden])
-* **[A0.0.3]**: [Formulierung der Aufgabe A0.0.3] (Abhängigkeiten: [nicht vorhanden])
-* [...]
+* **A.1.1.1**: Erstellung eines GUI-Fenster zur eingabe der URL ***(Abhängigkeiten: nicht vorhanden)***
+* **A.1.1.2**:  Methide zum Überschreiben der Default-URL ***(Abhängigkeiten: A.1.1.1)***
 #### Joseph Loic Bisso-Bi-Ela:
 * **A.2.2.3**: Datensätze nach Ländern für Tabellen und andere Weiternutzug bereitstellen ***(Abhängigkeit: A.4.2.1)***
 * **A.2.2.4**: Datensätze nach Ländern und benutzerdefinierten Kriterien für Graphen und andere Weiternutzung bereitstellen ***(Abhängigkeit: A.3.2.1; A.4.2.1)***
 #### Toni Hamann:
-* **A3.3.1**: Erstellung der interaktiven Übersichtskarte (Abhängigkeiten: [nicht vorhanden])
-* **[A1.1.2]**: [Formulierung der Aufgabe A1.1.2] (Abhängigkeiten: [A1.1.1])
-* [...]
+* **A.3.2.1**: Erstellung einer Tabelle im neuen Fenster 
+* **A.3.3.1**: Einfügensdes Kalenders in die Tabelle 
+* **A.3.4.1**: Implementierung einer Methode zur Berechnung eines 7-Tagen-Durchschnitts ***(Abhängigkeit: nicht vorhanden)***
 #### Klemens Körnig:
-* **A4.3.1**: Erstellung einer Zeitstrahlmaske (Abhängigkeiten: [nicht vorhanden])
-* **[A4.1.2]**: [Formulierung der Aufgabe A4.1.2] (Abhängigkeiten: [A1.1.1])
-* [...]
+* **A4.3.1**: Implementierung der Graphen ***(Abhängigkeiten: nicht vorhanden)***
+* **A.4.3.2**: Anpassungen der Skalierung der Graphen ***(Abhängigkeiten: A.4.3.1)***
+* **A.4.3.3**: Aktualisierung der UI für Graphen, BarChart, Tabelle ***(Abhängigkeit: A.4.3.1)***
+* **A4.2.4**: BarChart geteilt auf zwei Tabs für Infizierte und Tode ***(Abhängigkeit: A.4.2.1, A.4.2.2, A.4.2.3)***
+* **A.4.4.1**: Erstellung einer Methode zur Darstellung für Infizierte pro 100.000 Einwohner ***(Abhängigkeiten: nicht vorhanden)***
 
 
 ***
 
 ***
 
-# Sprintabschluss-Meeting  (30/08/2020)
+# Sprintabschluss-Meeting  (31/08/2020)
 > Bei abgeschlossenen Aufgaben, Zielkriterien und User-Stories muss die Revisionsnummer angegeben werden, mit der die Aufgabe, das Zielkriterium oder die User-Story abgeschlossen wurde.
 > 
 > Wenn ein Zielkriterium im aktuellen Sprint abgeschlossen wurde, können die diesem Zielkriterium zugeordneten Aufgaben weggelassen werden. Ist das Zielkriterium nicht abgeschlossen muss der Status der einzelnen Aufgaben hier aufgeführt werden. Im folgenden Sprint kann bei bereits abgeschlossenen Zielkriterien die Revisionsnummer weggelassen werden.
@@ -40,17 +40,16 @@
 > Im Sprintabschluss müssen alle geplanten Aufgaben repräsentiert sein - entweder die Aufgabe direkt oder durch das abgeschlossene dazugehörige Zielkriterium.
 
 ### Anwesende Gruppenmitglieder 
- 1. [Vorname Nachname]
+ 1. David Siegmund
  2. Bisso-Bi-Ela Joseph Loic
- 3. [Vorname Nachname]
- 4. [Vorname Nachname]
+ 3. Toni Hamann
+ 4. Klemens Köring
 
 ## Projektstatus
 ### User-Story 1 - [in Bearbeitung]
-* **[Z.1.1]:** [abgeschlossen] (revisionnummer)
-* **[Z.1.2]:** [nicht begonnen]
-* **[Z.1.3]:** [nicht begonnen]
-* **[Z.1.4]:** [nicht begonnen]
+* **Z.1** [abgeschlossen]   
+    * **A.1.1.1**: Erstellung eines GUI-Fenster zur eingabe der URL ***(Abhängigkeiten: nicht vorhanden)***
+    * **A.1.1.2**:  Methide zum Überschreiben der Default-URL ***(Abhängigkeiten: A.1.1.1)***
 
 ### User-Story 2 - [in Bearbeitung]
 * **Z.2.1: Heruntergeladene Datenbank reduziert** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/b80ff9d4d679dac7745ff416c6bf7120288e8d77#diff-40a01c0c61aea180550ccb8592c7ec84R29-R106)
@@ -65,11 +64,26 @@
 * **Z.2.4: Datenbankvorschau** [abgeschlossen](a4b65800a9b4ce1a3ec06672522394404ffc0637)
 
 
-### ...
+## Projektstatus
+### User-Story 3 - [in Bearbeitung]
+* **Z.3.2** [abgeschlossen]
+    * **A.3.2.1**: Erstellung einer Tabelle im neuen Fenster [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/9f316802eb92fa451734d7eeadaaa4bae11f76ad)
+* **Z.3.3** [abgeschlossen]
+* **A.3.3.1**: Einfügensdes Kalenders in die Tabelle [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/8137677cb95354792cc286c562f2811c30c23617)
+* **Z.3.4** [abgeschlossen]
+* **A.3.4.1**: Implementierung einer Methode zur Berechnung eines 7-Tagen-Durchschnitts [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/b14c588b9893b449d5e226432abb9fd715ec5232)
 
-### Weitere Aufgaben
-* **[A0.0.3]:** [nicht begonnen] 
-* [...]
+## Projektstatus
+### User-Story 4 - [in Bearbeitung]
+* **Z.3** [abgeschlossen] 
+    * **A4.3.1: Implementierung der Graphen** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/b95b2c14f16c9de71b953456d49aac6bc762f818)
+    * **A.4.3.2**: Anpassungen der Skalierung der Graphen [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/d050613fece3fa6b73e4582dccd429fb23f9f59b)
+    * **A.4.3.3: Aktualisierung der UI für Graphen, BarChart, Tabelle** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/b95b2c14f16c9de71b953456d49aac6bc762f818)
+* **Z.4.2** [abgeschlossen]
+    * **A4.2.4: BarChart geteilt auf zwei Tabs für Infizierte und Tode** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/687e26bf3838594d87ea887131b15cc2a54e9933)
+* **Z.4.4** [abgeschlossen]
+    * **A.4.4.1: Erstellung einer Methode zur Darstellung für Infizierte pro 100.000 Einwohner** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/)
+
 
 ## Retrospektive
-[Bewertung der Sprintplanung und Zusammenarbeit]
+Gute Zusammenarbeit der Gruppe. Jeder war an den vorher vereinbarten Terminen anwesend.
