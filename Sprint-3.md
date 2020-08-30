@@ -82,7 +82,7 @@
 * **Z.4.2** [abgeschlossen]
     * **A4.2.4: BarChart geteilt auf zwei Tabs für Infizierte und Tode** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/687e26bf3838594d87ea887131b15cc2a54e9933)
 * **Z.4.4** [abgeschlossen]
-    * **A.4.4.1: Erstellung einer Methode zur Darstellung für Infizierte pro 100.000 Einwohner** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/)
+    * **A.4.4.1: Erstellung einer Methode zur Darstellung für Infizierte pro 100.000 Einwohner** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/fd6b1f2b3a4544c2b91abb97b4e8777913acf40f)
 
 
 ## Retrospektive
