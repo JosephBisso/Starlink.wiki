@@ -1,4 +1,4 @@
-﻿# 1. Sprintmeeting (24/06/2020)
+# 1. Sprintmeeting (24/06/2020)
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -19,20 +19,22 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Vorname Nachname]:
+### [Toni Hamann]:
 ##### Bearbeitet
 * [...]
 ##### Geplant
-* [...]
+* **A.3.1.1:** Erstellung einer Übersichtskarte 
+* **A.3.1.2:** Erstellung der Buttons und Dateien für alle Länder 
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Vorname Nachname]:
+### [Klemens Köring]:
 ##### Bearbeitet
 * [...]
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
+* **A.4.2.1:** Erstellung eines BarChart-Rohlings 
+* **A.4.2.2:** Intergreieren der BarChart in jede Länderdatei 
+#### Aufgetretene Probleme (optional)
 * [...]
 
 # 2. Sprintmeeting (01/07/2020)
@@ -54,7 +56,21 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-## [...]
+### [Toni Hamann]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
+
+### [Klemens Köring]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
 
 # 3. Sprintmeeting (08/07/2020)
 ## Anwesende Gruppenmitglieder 
@@ -77,7 +93,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Vorname Nachname]:
+### [Toni Hamann]:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -85,7 +101,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Vorname Nachname]:
+### [Klemens Köring]:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -112,7 +128,21 @@
 * **A.2.2.1:** Zu- und Eingriff auf die reduzierte Datenbank ermöglichen
 * **A.2.3.1:** Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen
 
-## [...]
+### [Toni Hamann]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
+
+### [Klemens Köring]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
 
 # 5. Sprintmeeting (22/07/2020)
 ## Anwesende Gruppenmitglieder 
@@ -141,23 +171,27 @@
 * **A.2.4.1:** Datensätzen aus der Datenbank als Vorschau tabellarisch darstellen
 
 
-### [Vorname Nachname]:
+### [Toni Hamann]:
 ##### Bearbeitet
-* [...]
+* **A.3.1.1:** Erstellung einer Übersichtskarte 
+* **A.3.1.2:** Erstellung der Buttons und Dateien für alle Länder 
 ##### Geplant
-* [...]
+* **A.3.2.1:** Erstellung einer Tabelle im neuen Fenster
+* **A.3.3.1:** Einfügen des Kalenders in die Tabelle 
+##### Aufgetretene Probleme (optional)
+* Die Übersichtskarte war Anfang zu groß, sodass sie nicht bei allen Gruppenmitgliedern richtig angezeigt werden konnte.
+
+### [Klemens Köring]:
+##### Bearbeitet
+* **A.4.2.1:** Erstellung eines BarChart-Rohlings
+* **A.4.2.2:** Intergreieren der BarChart in jede Länderdatei
+##### Geplant
+* **A.4.2.3:** Anpassung der UI für die Darstellung der BarChart
+* **A4.1.1:** Abrufung der Datenstränge
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Vorname Nachname]:
-##### Bearbeitet
-* [...]
-##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
-
-# 6. Sprintmeeting (29/08/2020)
+# 6. Sprintmeeting (29/07/2020)
 ## Anwesende Gruppenmitglieder 
 
 ### [Vorname Nachname]:
@@ -180,7 +214,24 @@
 ##### Aufgetretene Probleme (optional)
 * Keine Aktualisierung möglich [Bug Report #1](https://github.com/TUBSAPISS2020/pm-starlink/issues/4)
 
-## [...]
+### [Toni Hamann]:
+##### Bearbeitet
+* **A.3.2.1:** Erstellung einer Tabelle im neuen Fenster
+* **A.3.3.1:** Einfügen des Kalenders in die Tabelle 
+##### Geplant
+* **A.3.3.1:** Einfügens des Kalenders in die Tabelle
+##### Aufgetretene Probleme (optional)
+* [...]
+
+### [Klemens Köring]:
+##### Bearbeitet
+* **A.4.2.3:** Anpassung der UI für die Darstellung der BarChart
+* **A4.1.1:** Abrufung der Datenstränge
+##### Geplant
+* **A4.3.1:** Implementierung der Graphen
+* **A.4.3.2:** Anpassungen der Skalierung der Graphen
+##### Aufgetretene Probleme (optional)
+* [...]
 
 # 7. Sprintmeeting (5/08/2020)
 ## Anwesende Gruppenmitglieder 
@@ -206,19 +257,22 @@
 * Programm stürzt nach Wahl eines Landes ab [Bug Report #3](https://github.com/TUBSAPISS2020/pm-starlink/issues/6)
 * Programm stürzt nach Bestätigen des Datums ab [Bug Report #4](https://github.com/TUBSAPISS2020/pm-starlink/issues/7)
 
-### [Vorname Nachname]:
+### [Toni Hamann]:
 ##### Bearbeitet
-* [...]
+* **A.3.3.1:** Einfügens des Kalenders in die Tabelle
 ##### Geplant
-* [...]
+* **A.3.2.1:** Erstellung einer Tabelle im neuen Fenster
+* **A.3.4.1:** Implementierung einer Methode zur Berechnung eines 7-Tagen-Durchschnitts
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Vorname Nachname]:
+### [Klemens Köring]:
 ##### Bearbeitet
-* [...]
+* **A4.3.1:** Implementierung der Graphen
+* **A.4.3.2:** Anpassungen der Skalierung der Graphen
 ##### Geplant
-* [...]
+* **A4.2.4:** BarChart geteilt auf zwei Tabs für Infizierte und Tode
+* **A.4.3.3:** Aktualisierung der UI für Graphen, BarChart, Tabelle
 ##### Aufgetretene Probleme (optional)
 * [...]
 
@@ -241,7 +295,21 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-## [...]
+### [Toni Hamann]:
+##### Bearbeitet
+* **A.3.2.1:** Erstellung einer Tabelle im neuen Fenster
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
+
+### [Klemens Köring]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
 
 # 9. Sprintmeeting (19/08/2020)
 ## Anwesende Gruppenmitglieder 
@@ -262,11 +330,27 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-## [...]
+### [Toni Hamann]:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
+
+### [Klemens Köring]:
+##### Bearbeitet
+* **A4.2.4:** BarChart geteilt auf zwei Tabs für Infizierte und Tode
+* **A.4.3.3:** Aktualisierung der UI für Graphen, BarChart, Tabelle
+##### Geplant
+* **A.4.4.1:** Erstellung einer Methode zur Darstellung für Infizierte pro 100.000 Einwohner
+##### Aufgetretene Probleme (optional)
+* [...]
 
 
 # 10. Sprintmeeting (26/08/2020)
 ## Anwesende Gruppenmitglieder 
+
 ### [Vorname Nachname]:
 ##### Bearbeitet
 * [...]
@@ -276,6 +360,22 @@
 * [...]
 
 ### Bisso-Bi-Ela Joseph Loic:
+##### Bearbeitet
+* [...]
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
+
+### [Toni Hamann]:
+##### Bearbeitet
+* **A.3.4.1:** Implementierung einer Methode zur Berechnung eines 7-Tagen-Durchschnitts
+##### Geplant
+* [...]
+##### Aufgetretene Probleme (optional)
+* [...]
+
+### [Klemens Köring]:
 ##### Bearbeitet
 * [...]
 ##### Geplant
