@@ -34,7 +34,7 @@
 
 ***
 
-# Sprintabschluss-Meeting  (29/07/2020)
+# Sprintabschluss-Meeting  (31/07/2020)
 > Bei abgeschlossenen Aufgaben, Zielkriterien und User-Stories muss die Revisionsnummer angegeben werden, mit der die Aufgabe, das Zielkriterium oder die User-Story abgeschlossen wurde.
 > 
 > Wenn ein Zielkriterium im aktuellen Sprint abgeschlossen wurde, können die diesem Zielkriterium zugeordneten Aufgaben weggelassen werden. Ist das Zielkriterium nicht abgeschlossen muss der Status der einzelnen Aufgaben hier aufgeführt werden. Im folgenden Sprint kann bei bereits abgeschlossenen Zielkriterien die Revisionsnummer weggelassen werden.
