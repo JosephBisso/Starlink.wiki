@@ -25,13 +25,12 @@
 * [...]
 
 ### Klemens Köring:
-##### Bearbeitet
-* [...]
+* **A.4.0.0:** Informieren über realsieren von Diagrammen 
+
 ##### Geplant
 * **A.4.2.1:** Erstellung eines BarChart-Rohlings 
 * **A.4.2.2:** Intergreieren der BarChart in jede Länderdatei 
-#### Aufgetretene Probleme (optional)
-* [...]
+
 
 # 2. Sprintmeeting (01/07/2020)
 ## Anwesende Gruppenmitglieder 
@@ -60,11 +59,10 @@
 
 ### Klemens Köring:
 ##### Bearbeitet
-* [...]
+* **A.4.0.0:** Informieren über realsieren von Diagrammen 
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.4.2.1:** Erstellung eines BarChart-Rohlings 
+* **A.4.2.2:** Intergreieren der BarChart in jede Länderdatei
 
 # 3. Sprintmeeting (08/07/2020)
 ## Anwesende Gruppenmitglieder 
@@ -96,12 +94,9 @@
 * [...]
 
 ### Klemens Köring:
-##### Bearbeitet
-* [...]
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.4.2.1:** Erstellung eines BarChart-Rohlings 
+* **A.4.2.2:** Intergreieren der BarChart in jede Länderdatei
 
 # 4. Sprintmeeting (15/07/2020)
 ## Anwesende Gruppenmitglieder 
@@ -131,12 +126,9 @@
 * [...]
 
 ### Klemens Köring:
-##### Bearbeitet
-* [...]
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.4.2.2:** Intergreieren der BarChart in jede Länderdatei
+
 
 # 5. Sprintmeeting (22/07/2020)
 ## Anwesende Gruppenmitglieder 
@@ -181,8 +173,7 @@
 ##### Geplant
 * **A.4.2.3:** Anpassung der UI für die Darstellung der BarChart
 * **A4.1.1:** Abrufung der Datenstränge
-##### Aufgetretene Probleme (optional)
-* [...]
+
 
 # 6. Sprintmeeting (29/07/2020)
 ## Anwesende Gruppenmitglieder 
@@ -222,8 +213,7 @@
 ##### Geplant
 * **A4.3.1:** Implementierung der Graphen
 * **A.4.3.2:** Anpassungen der Skalierung der Graphen
-##### Aufgetretene Probleme (optional)
-* [...]
+
 
 # 7. Sprintmeeting (5/08/2020)
 ## Anwesende Gruppenmitglieder 
@@ -263,9 +253,8 @@
 * **A.4.3.2:** Anpassungen der Skalierung der Graphen
 ##### Geplant
 * **A4.2.4:** BarChart geteilt auf zwei Tabs für Infizierte und Tode
-* **A.4.3.3:** Aktualisierung der UI für Graphen, BarChart, Tabelle
-##### Aufgetretene Probleme (optional)
-* [...]
+
+
 
 # 8. Sprintmeeting (12/08/2020)
 ## Anwesende Gruppenmitglieder 
@@ -293,12 +282,9 @@
 * [...]
 
 ### Klemens Köring:
-##### Bearbeitet
-* [...]
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.4.3.3:** Aktualisierung der UI für Graphen, BarChart, Tabelle
+
 
 # 9. Sprintmeeting (19/08/2020)
 ## Anwesende Gruppenmitglieder 
@@ -331,8 +317,7 @@
 * **A.4.3.3:** Aktualisierung der UI für Graphen, BarChart, Tabelle
 ##### Geplant
 * **A.4.4.1:** Erstellung einer Methode zur Darstellung für Infizierte pro 100.000 Einwohner
-##### Aufgetretene Probleme (optional)
-* [...]
+
 
 
 # 10. Sprintmeeting (26/08/2020)
@@ -361,8 +346,4 @@
 
 ### Klemens Köring:
 ##### Bearbeitet
-* [...]
-##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.4.4.1:** Erstellung einer Methode zur Darstellung für Infizierte pro 100.000 Einwohner
