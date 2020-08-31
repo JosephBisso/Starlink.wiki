@@ -14,10 +14,10 @@
 * **A.1.4.1**: Jüngstes Datum wird aus dem Datensatz ausgelesen ***(Abhängigkeiten: A.1.2.1)***
 * **A.1.4.2**: Label mit letztem Stand wird im MainWindow angezeigt ***(Abhängigkeiten: A.1.4.1)***
 #### Joseph Loic Bisso-Bi-Ela:
-* **A.2.1.1**: Zu- und Eingriff auf die heruntergeladene Datenbank ermöglichen ***(Abhängigkeiten: A.1.2.1)***
+* **A.2.1.1**: Zugriff auf die heruntergeladene Datenbank ermöglichen ***(Abhängigkeiten: A.1.2.1)***
 * **A.2.1.2**: Heruntergeladene Datenabank auf die nötigen Daten reduzieren ***(Abhängigkeiten: A.1.2.1)***
 * **A.2.2.1**: Zu- und Eingriff auf die reduzierte Datenbank ermöglichen ***(Abhängigkeiten: nicht vorhanden)***
-* **A.2.3.1**: Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen ***(Abhängigkeiten: A1.1.1)***
+* **A.2.3.1**: Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen ***(Abhängigkeiten: A1.2.1)***
 #### Toni Hamann:
 * **A.3.1.1**: Erstellung einer Übersichtskarte ***(Abhängigkeiten: nicht vorhanden)***
 * **A.3.1.2**: Erstellung der Buttons und Dateien für alle Länder ***(Abhängigkeiten: A.3.1.1)***
@@ -48,11 +48,11 @@
 ## Projektstatus
 ### User-Story 1 - [in Bearbeitung]
 * **Z.1.2** [abgeschlossen]
-    * **A.1.2.1: HTTP-Downloader implemetieren**  [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/4faeac3a2b5a921168e35581cb8a7f34f97f5635)
-    * **A.1.2.2**: Download-Button im Hauptfenster zum Starten des Downloaders [abgschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/38cbb7d1f5ec7df1a95aed154893befe952632df)
+    * **A.1.2.1: HTTP-Downloader implemetieren**  [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/4faeac3a2b5a921168e35581cb8a7f34f97f5635)
+    * **A.1.2.2**: Download-Button im Hauptfenster zum Starten des Downloaders [abgschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/38cbb7d1f5ec7df1a95aed154893befe952632df)
 * **Z.1.4** 
-    * **A.1.4.1: Jüngstes Datum wird aus dem Datensatz ausgelesen** [abgschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/38cbb7d1f5ec7df1a95aed154893befe952632df)
-    * **A.1.4.2: Label mit letztem Stand wird im MainWindow angezeigt** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/38cbb7d1f5ec7df1a95aed154893befe952632df)
+    * **A.1.4.1: Jüngstes Datum wird aus dem Datensatz ausgelesen** [abgschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/38cbb7d1f5ec7df1a95aed154893befe952632df)
+    * **A.1.4.2: Label mit letztem Stand wird im MainWindow angezeigt** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/38cbb7d1f5ec7df1a95aed154893befe952632df)
 * **Z.1.2** [nicht begonnen]
 * **Z.1.3** [nicht begonnen]
 
