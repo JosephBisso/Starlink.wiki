@@ -8,4 +8,4 @@
 
 ***Link: /pdf/Anleitung.pdf***
  
-[[Anleintung|pdf]]
+[[Anleintung|pdf/Anleitung.pdf]]

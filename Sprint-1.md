@@ -84,10 +84,10 @@
 * **Z.4.4** [in Bearbeitung]
 
 ### Weitere Aufgaben
-* **A.2.2.0: UI für Aktionen auf die Datenbankerstellen ** [in Bearbeitung]  
+* **A.2.2.0: UI für Aktionen auf die Datenbankerstellen** [in Bearbeitung]  
 * **A.2.4.0: UI für den tabellirsichen Vorschau von Datensätzen aus Datenbank erstellen** [in Bearbeitung] 
 
 
 ## Retrospektive 
--gute Zusammenarbeit 
--kreative Ansätze und äußerst hilfbereit bei Lösungsansätzen 
+* gute Zusammenarbeit 
+* kreative Ansätze und äußerst hilfbereit bei Lösungsansätzen 

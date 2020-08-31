@@ -50,8 +50,8 @@
 ## Projektstatus
 ### User-Story 1 - [in Bearbeitung]
 * **Z.1.1:**  [in Bearbeitung] 
-    * **A.1.1.1 Erstellung eines GUI-Fenster zur eingabe der URL[in Bearbeitung] (Konnte nicht abgeschlossen werden, weil die Buttons der UI nicht funktioniert haben)
-    * **A.1.1.2 Methode zum Überschreiben der Default-URL[in Bearbeitung] ()
+    * **A.1.1.1 Erstellung eines GUI-Fenster zur eingabe der URL** [in Bearbeitung] (Konnte nicht abgeschlossen werden, weil die Buttons der UI nicht funktioniert haben)
+    * **A.1.1.2 Methode zum Überschreiben der Default-URL** [in Bearbeitung] ()
 * **Z.1.2:** [nicht begonnen]
 * **Z.1.3:** [nicht begonnen]
 * **Z.1.4:** [nicht begonnen]
@@ -85,8 +85,8 @@
 
 
 ### Weitere Aufgaben
-* **A.1.1.0: Icon Erstellung** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/7175b49e7ddc88a95518b504f4a2fa3e9ec0d51c)
+* **A.1.1.0: Icon Erstellung** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/7175b49e7ddc88a95518b504f4a2fa3e9ec0d51c)
 
 ## Retrospektive
--nichts zu beanstanden 
--jeder hat tatkräftig an dem Projekt und den Zusammenhalt der Gruppe gearbeitet
+* nichts zu beanstanden 
+* jeder hat tatkräftig an dem Projekt und den Zusammenhalt der Gruppe gearbeitet

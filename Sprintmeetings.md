@@ -349,7 +349,7 @@
 ### Bisso-Bi-Ela Joseph Loic:
 * **A.2.2.6:** Back-up Datenbank aktualisieren
 ##### Geplant
-* **A.2.0.0: Quelltext auf Fehler überprüfen
+* **A.2.0.0:** Quelltext auf Fehler überprüfen
 
 ### Toni Hamann:
 ##### Bearbeitet

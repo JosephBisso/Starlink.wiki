@@ -63,8 +63,6 @@
   * **A.2.3.2: Manuelles Synchronisieren** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/a117d6f527e1d80672d22d8661e0842298397d20#diff-40a01c0c61aea180550ccb8592c7ec84R384-R389)
 * **Z.2.4: Datenbankvorschau** [abgeschlossen](a4b65800a9b4ce1a3ec06672522394404ffc0637)
 
-
-## Projektstatus
 ### User-Story 3 - [abgeschlossen]
 * **Z.3.2** [abgeschlossen]
     * **A.3.2.1**: Erstellung einer Tabelle im neuen Fenster [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/9f316802eb92fa451734d7eeadaaa4bae11f76ad)
@@ -73,13 +71,12 @@
 * **Z.3.4** [abgeschlossen]
     * **A.3.4.1**: Implementierung einer Methode zur Berechnung eines 7-Tagen-Durchschnitts [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/b14c588b9893b449d5e226432abb9fd715ec5232)
 
-## Projektstatus
 ### User-Story 4 - [abgeschlossen]
 * **Z.4.2** [abgeschlossen]
-    * **A.4.2.4: BarChart geteilt auf zwei Tabs für Infizierte und Tode** [abgeschlossen] (https://github.com/TUBSAPISS2020/pm-starlink/commit/687e26bf3838594d87ea887131b15cc2a54e9933)
+    * **A.4.2.4: BarChart geteilt auf zwei Tabs für Infizierte und Tode** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/687e26bf3838594d87ea887131b15cc2a54e9933)
 * **Z.4.3** [abgeschlossen] 
     * **A.4.3.1: Implementierung der Graphen** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/b95b2c14f16c9de71b953456d49aac6bc762f818)
-    * **A.4.3.2: Anpassungen der Skalierung der Graphen* [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/d050613fece3fa6b73e4582dccd429fb23f9f59b)
+    * **A.4.3.2: Anpassungen der Skalierung der Graphen** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/d050613fece3fa6b73e4582dccd429fb23f9f59b)
     * **A.4.3.3: Aktualisierung der UI für Graphen, BarChart, Tabelle** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/b95b2c14f16c9de71b953456d49aac6bc762f818)
 * **Z.4.4** [abgeschlossen]
     * **A.4.4.1: Erstellung einer Methode zur Darstellung für Infizierte pro 100.000 Einwohner** [abgeschlossen](https://github.com/TUBSAPISS2020/pm-starlink/commit/fd6b1f2b3a4544c2b91abb97b4e8777913acf40f)
