@@ -12,14 +12,10 @@
 * [Optional können hier aufgetretene Probleme beschrieben werden.]
 
 ### Bisso-Bi-Ela Joseph Loic:
-##### Bearbeitet
-* [...]
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.2.0.0:** Sich über Datenbanken informieren und Wahl eines geeigneten Datenbanktyps
 
-### [Toni Hamann]:
+### Toni Hamann:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -28,7 +24,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Klemens Köring]:
+### Klemens Köring:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -50,13 +46,11 @@
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
-* [...]
+* **A.2.0.0:** Sich über Datenbanken informieren und Wahl eines geeigneten Datenbanktyps
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.2.2.0:** eine SQLite Datenbank erstellen und mit Programm verbinden
 
-### [Toni Hamann]:
+### Toni Hamann:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -64,7 +58,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Klemens Köring]:
+### Klemens Köring:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -87,13 +81,13 @@
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
-* [...]
+* **A.2.2.0:** eine SQLite Datenbank erstellen und mit Programm verbinden
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.2.1.0:** sich über Json Datenbanken informieren
+##### Aufgetretene Probleme 
+* SQLite Datenbanken sind wenig flexibel und eignen sich nicht gut zum Projekt.
 
-### [Toni Hamann]:
+### Toni Hamann:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -101,7 +95,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Klemens Köring]:
+### Klemens Köring:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -122,13 +116,13 @@
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
-* [...]
+* **A.2.1.0:** sich über Json Datenbanken informieren
 ##### Geplant
-* **A.2.1.1:** Zu- und Eingriff auf die heruntergeladene Datenbank ermöglichen
+* **A.2.1.1:** Zu- und Eingriff auf die Json heruntergeladene Datenbank ermöglichen
 * **A.2.2.1:** Zu- und Eingriff auf die reduzierte Datenbank ermöglichen
 * **A.2.3.1:** Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen
 
-### [Toni Hamann]:
+### Toni Hamann:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -136,7 +130,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Klemens Köring]:
+### Klemens Köring:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -165,13 +159,12 @@
 * **A.2.3.1:** Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen
 * **A.2.4.0:** UI für den tabellirsichen Vorschau von Datensätzen aus Datenbank erstellen 
 ##### Geplant
-* **A.2.2.1:** Zu- und Eingriff auf reduzierte Datenbank ermöglichen
 * **A.2.2.2:** Back-up Datenbank erstellen, mit Programm knüpfen und Zugriff darauf ermöglichen
 * **A.2.3.1:** Manuelle Synchronisierung der reduzierten mit der heruntergeladenen Datenbank gestatten
 * **A.2.4.1:** Datensätzen aus der Datenbank als Vorschau tabellarisch darstellen
 
 
-### [Toni Hamann]:
+### Toni Hamann:
 ##### Bearbeitet
 * **A.3.1.1:** Erstellung einer Übersichtskarte 
 * **A.3.1.2:** Erstellung der Buttons und Dateien für alle Länder 
@@ -181,7 +174,7 @@
 ##### Aufgetretene Probleme (optional)
 * Die Übersichtskarte war Anfang zu groß, sodass sie nicht bei allen Gruppenmitgliedern richtig angezeigt werden konnte.
 
-### [Klemens Köring]:
+### Klemens Köring:
 ##### Bearbeitet
 * **A.4.2.1:** Erstellung eines BarChart-Rohlings
 * **A.4.2.2:** Intergreieren der BarChart in jede Länderdatei
@@ -204,7 +197,6 @@
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
-* **A.2.2.1:** Zu- und Eingriff auf reduzierte Datenbank ermöglichen
 * **A.2.2.2:** Back-up Datenbank erstellen, mit Programm knüpfen und Zugriff darauf ermöglichen
 * **A.2.3.1:** Manuelle Synchronisierung der reduzierten mit der heruntergeladenen Datenbank gestatten
 * **A.2.4.1:** Datensätzen aus der Datenbank als Vorschau tabellarisch darstellen
@@ -214,7 +206,7 @@
 ##### Aufgetretene Probleme (optional)
 * Keine Aktualisierung möglich [Bug Report #1](https://github.com/TUBSAPISS2020/pm-starlink/issues/4)
 
-### [Toni Hamann]:
+### Toni Hamann:
 ##### Bearbeitet
 * **A.3.2.1:** Erstellung einer Tabelle im neuen Fenster
 * **A.3.3.1:** Einfügen des Kalenders in die Tabelle 
@@ -223,7 +215,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Klemens Köring]:
+### Klemens Köring:
 ##### Bearbeitet
 * **A.4.2.3:** Anpassung der UI für die Darstellung der BarChart
 * **A4.1.1:** Abrufung der Datenstränge
@@ -251,13 +243,12 @@
 * **A.2.2.3:** Datensätze nach Ländern für Tabellen und andere Weiternutzug bereitstellen
 * **A.2.2.4:** Datensätze nach Ländern und benutzerdefinierten Kriterien für Graphen und andere Weiternutzung bereitstellen
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* Projekt nicht ausführbar [Bug Report #2](https://github.com/TUBSAPISS2020/pm-starlink/issues/5)
+* **A.2.2.5:** Verbesserung der Methoden, um die Rechnungen schneller zu machen
+##### Aufgetretene Probleme 
 * Programm stürzt nach Wahl eines Landes ab [Bug Report #3](https://github.com/TUBSAPISS2020/pm-starlink/issues/6)
 * Programm stürzt nach Bestätigen des Datums ab [Bug Report #4](https://github.com/TUBSAPISS2020/pm-starlink/issues/7)
 
-### [Toni Hamann]:
+### Toni Hamann:
 ##### Bearbeitet
 * **A.3.3.1:** Einfügens des Kalenders in die Tabelle
 ##### Geplant
@@ -266,7 +257,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Klemens Köring]:
+### Klemens Köring:
 ##### Bearbeitet
 * **A4.3.1:** Implementierung der Graphen
 * **A.4.3.2:** Anpassungen der Skalierung der Graphen
@@ -289,13 +280,11 @@
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
-* [...]
+* **A.2.2.5:** Verbesserung sämtlicher Methoden, um die Rechnungen schneller zu machen
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.2.4.2:** Letzten Stand der verbundenen Datenbank im Vorschau angeben
 
-### [Toni Hamann]:
+### Toni Hamann:
 ##### Bearbeitet
 * **A.3.2.1:** Erstellung einer Tabelle im neuen Fenster
 ##### Geplant
@@ -303,7 +292,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Klemens Köring]:
+### Klemens Köring:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -324,13 +313,11 @@
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
-* [...]
+* **A.2.4.2:** Letzten Stand der verbundenen Datenbank im Vorschau angeben
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.2.2.6:** Back-up Datenbank aktualisieren
 
-### [Toni Hamann]:
+### Toni Hamann:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -338,7 +325,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Klemens Köring]:
+### Klemens Köring:
 ##### Bearbeitet
 * **A4.2.4:** BarChart geteilt auf zwei Tabs für Infizierte und Tode
 * **A.4.3.3:** Aktualisierung der UI für Graphen, BarChart, Tabelle
@@ -360,14 +347,11 @@
 * [...]
 
 ### Bisso-Bi-Ela Joseph Loic:
-##### Bearbeitet
-* [...]
+* **A.2.2.6:** Back-up Datenbank aktualisieren
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.2.0.0: Quelltext auf Fehler überprüfen
 
-### [Toni Hamann]:
+### Toni Hamann:
 ##### Bearbeitet
 * **A.3.4.1:** Implementierung einer Methode zur Berechnung eines 7-Tagen-Durchschnitts
 ##### Geplant
@@ -375,7 +359,7 @@
 ##### Aufgetretene Probleme (optional)
 * [...]
 
-### [Klemens Köring]:
+### Klemens Köring:
 ##### Bearbeitet
 * [...]
 ##### Geplant
