@@ -16,13 +16,11 @@
 * **A.2.0.0:** Sich über Datenbanken informieren und Wahl eines geeigneten Datenbanktyps
 
 ### Toni Hamann:
-##### Bearbeitet
-* [...]
 ##### Geplant
 * **A.3.1.1:** Erstellung einer Übersichtskarte 
 * **A.3.1.2:** Erstellung der Buttons und Dateien für alle Länder 
 ##### Aufgetretene Probleme (optional)
-* [...]
+* Aufgaben wurden nicht beendet
 
 ### Klemens Köring:
 * **A.4.0.0:** Informieren über realsieren von Diagrammen 
@@ -50,12 +48,11 @@
 * **A.2.2.0:** eine SQLite Datenbank erstellen und mit Programm verbinden
 
 ### Toni Hamann:
-##### Bearbeitet
-* [...]
 ##### Geplant
-* [...]
+* **A.3.1.1:** Erstellung einer Übersichtskarte 
+* **A.3.1.2:** Erstellung der Buttons und Dateien für alle Länder 
 ##### Aufgetretene Probleme (optional)
-* [...]
+* Aufgaben wurden nicht beendet
 
 ### Klemens Köring:
 ##### Bearbeitet
@@ -86,12 +83,9 @@
 * SQLite Datenbanken sind wenig flexibel und eignen sich nicht gut zum Projekt.
 
 ### Toni Hamann:
-##### Bearbeitet
-* [...]
 ##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
+* **A.3.1.1:** Erstellung einer Übersichtskarte 
+* **A.3.1.2:** Erstellung der Buttons und Dateien für alle Länder 
 
 ### Klemens Köring:
 ##### Geplant
@@ -118,12 +112,11 @@
 * **A.2.3.1:** Reduzierte Datenbank nach jedem Programm start auf den Stand des heruntergeladenen Datenbank bringen
 
 ### Toni Hamann:
-##### Bearbeitet
-* [...]
 ##### Geplant
-* [...]
+* **A.4.2.1:** Erstellung eines BarChart-Rohlings 
+* **A.4.2.2:** Intergreieren der BarChart in jede Länderdatei
 ##### Aufgetretene Probleme (optional)
-* [...]
+* Aufgaben im Endstadium
 
 ### Klemens Köring:
 ##### Geplant
@@ -203,8 +196,7 @@
 * **A.3.3.1:** Einfügen des Kalenders in die Tabelle 
 ##### Geplant
 * **A.3.3.1:** Einfügens des Kalenders in die Tabelle
-##### Aufgetretene Probleme (optional)
-* [...]
+
 
 ### Klemens Köring:
 ##### Bearbeitet
@@ -244,8 +236,7 @@
 ##### Geplant
 * **A.3.2.1:** Erstellung einer Tabelle im neuen Fenster
 * **A.3.4.1:** Implementierung einer Methode zur Berechnung eines 7-Tagen-Durchschnitts
-##### Aufgetretene Probleme (optional)
-* [...]
+
 
 ### Klemens Köring:
 ##### Bearbeitet
@@ -276,10 +267,8 @@
 ### Toni Hamann:
 ##### Bearbeitet
 * **A.3.2.1:** Erstellung einer Tabelle im neuen Fenster
-##### Geplant
-* [...]
 ##### Aufgetretene Probleme (optional)
-* [...]
+* **A.3.4.1:** noch in der Bearbeitung
 
 ### Klemens Köring:
 ##### Geplant
@@ -304,12 +293,10 @@
 * **A.2.2.6:** Back-up Datenbank aktualisieren
 
 ### Toni Hamann:
-##### Bearbeitet
-* [...]
 ##### Geplant
-* [...]
+* **A.3.4.1:** Implementierung einer Methode zur Berechnung eines 7-Tagen-Durchschnitts
 ##### Aufgetretene Probleme (optional)
-* [...]
+* Aufgabe noch in der Bearbeitung
 
 ### Klemens Köring:
 ##### Bearbeitet
@@ -339,10 +326,6 @@
 ### Toni Hamann:
 ##### Bearbeitet
 * **A.3.4.1:** Implementierung einer Methode zur Berechnung eines 7-Tagen-Durchschnitts
-##### Geplant
-* [...]
-##### Aufgetretene Probleme (optional)
-* [...]
 
 ### Klemens Köring:
 ##### Bearbeitet
