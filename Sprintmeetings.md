@@ -91,6 +91,8 @@
 ##### Geplant
 * **A.4.2.1:** Erstellung eines BarChart-Rohlings 
 * **A.4.2.2:** Intergreieren der BarChart in jede Länderdatei
+##### Aufgetretene Probleme (optional)
+* Aufgaben in Bearbeitung
 
 # 4. Sprintmeeting (15/07/2020)
 ## Anwesende Gruppenmitglieder 
@@ -121,6 +123,9 @@
 ### Klemens Köring:
 ##### Geplant
 * **A.4.2.2:** Intergreieren der BarChart in jede Länderdatei
+##### Aufgetretene Probleme (optional)
+* Aufgaben im Endstadium
+
 
 
 # 5. Sprintmeeting (22/07/2020)
