@@ -15,7 +15,7 @@
 
 ### Joseph Loic Bisso-Bi-Ela:
 
-* [1](https://github.com/TUBSAPISS2020/pm-starlink/commit/b80ff9d4d679dac7745ff416c6bf7120288e8d77)- b80ff9d4d679dac7745ff416c6bf7120288e8d77 - Datenbank.SQLITE auf JSON umprogrammiert
+* [1](https://github.com/TUBSAPISS2020/pm-starlink/commit/a4dff94661ef50d01fd5751f26f9e663590dd197)- a4dff94661ef50d01fd5751f26f9e663590dd197 - Methode dbVorschau verbessert
 * [2](https://github.com/TUBSAPISS2020/pm-starlink/commit/8f1f6c41c9d7e75a8d069e787d77e5fb7df92a4a)- 8f1f6c41c9d7e75a8d069e787d77e5fb7df92a4a - Backup-Datenbank hinzugefügt. Datenbank und bdVorschau UI bearbeitet
 * [3](https://github.com/TUBSAPISS2020/pm-starlink/commit/d911c94e8dfea1fc14054723b9486396eb4f88d2)- d911c94e8dfea1fc14054723b9486396eb4f88d2 - Problem mit Back-Up Datenbank behoben. Download funktionnert
 * [4](https://github.com/TUBSAPISS2020/pm-starlink/commit/1c33c8c1e29e221bcc2570458297e95dc283a333)- 1c33c8c1e29e221bcc2570458297e95dc283a333 - dbVorschau kompakt gemacht
@@ -27,7 +27,7 @@
 * [10](https://github.com/TUBSAPISS2020/pm-starlink/commit/2d1cd54244117fa6ccdf9ce9af4e6922b4aa9b01)- 2d1cd54244117fa6ccdf9ce9af4e6922b4aa9b01 - Label auf der X-Achse geändert
 
 
-### [Toni Hamann]:
+### Toni Hamann:
 
 * [1](https://github.com/TUBSAPISS2020/pm-starlink/commit/727b58093db7ac0f51fb9d5d327b23f126d95bff)- 727b58093db7ac0f51fb9d5d327b23f126d95bff - Einfügen einer Methode zur Berechnung zur Berechnung eines 7 Tage Durchschnitts
 * [2](https://github.com/TUBSAPISS2020/pm-starlink/commit/203629915129bc4bb0297c2d138939d888b38334)- 203629915129bc4bb0297c2d138939d888b38334 - Anpassung der Größe der Karte auf eine geringere Auflösung
