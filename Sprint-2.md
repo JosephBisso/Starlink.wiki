@@ -10,7 +10,7 @@
 
 #### David Siegmund:
 * **A.1.1.1**: Erstellung eines GUI-Fenster zur eingabe der URL ***(Abhängigkeiten: nicht vorhanden)***
-* **A.1.1.2**:  Methide zum Überschreiben der Default-URL ***(Abhängigkeiten: A.1.1.1)***
+* **A.1.1.2**:  Methode zum Überschreiben der Default-URL ***(Abhängigkeiten: A.1.1.1)***
 
 
 #### Joseph Loic Bisso-Bi-Ela:

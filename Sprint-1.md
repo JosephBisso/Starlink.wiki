@@ -84,6 +84,8 @@
 * **Z.4.4** [in Bearbeitung]
 
 ### Weitere Aufgaben
+* **A.1.2.0: Evaluation verschiedener Datenquellen: Screenscraping, Dateidownload**
+* **A.1.2.0: Finden einer vertrauenswürdigen Datenquelle**
 * **A.2.2.0: UI für Aktionen auf die Datenbankerstellen**
 * **A.2.4.0: UI für den tabellirsichen Vorschau von Datensätzen aus Datenbank erstellen**
 
@@ -91,3 +93,4 @@
 ## Retrospektive 
 * gute Zusammenarbeit 
 * kreative Ansätze und äußerst hilfbereit bei Lösungsansätzen 
+* US1: Große Abhängigkeit vom Erfolg der Implementierung der Downloader-Funktion. Probleme bei der Implementierung haben andere Entwicklungen aufgehalten

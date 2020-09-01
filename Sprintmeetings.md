@@ -1,15 +1,12 @@
 # 1. Sprintmeeting (24/06/2020)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### David Siegmund:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
-##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **[A.1.2.1]:** Mit Hilfe der QT-Beispiele und Stackoverflow versucht einen Dateidownloader zu implementieren 
+* **A.1.2.0:** Parallel: Suche nach Alternativen Quellen für die Daten. Informieren über Screenscraping.
 ##### Aufgetretene Probleme (optional)
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* Probleme bei der Schreibfunktion für Dateien.*
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Geplant
@@ -33,13 +30,12 @@
 # 2. Sprintmeeting (01/07/2020)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### David Siegmund:
 ##### Bearbeitet
-* [...]
+* **[A.1.2.1]:**  Probleme mit Write-File gelöst.
 ##### Geplant
-* [...]
 ##### Aufgetretene Probleme (optional)
-* [...]
+* SSL-Initialisierung schlägt fehl. Suche nach Gründen ohne Ergebnis
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
@@ -64,15 +60,13 @@
 # 3. Sprintmeeting (08/07/2020)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### David Siegmund:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+* **[A.1.2.1]:**  Implementierung der Downloadfunktion. Nur bei HTTP ohne SSL funktionstüchtig.
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **[A.1.2.1]:** SSL-Probleme konnten nicht gelöst werden. Bei Slack Betreuer fragen.
 ##### Aufgetretene Probleme (optional)
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* HTTP-Umleitung führt zu Fehler. Download der Daten von der EU-Seite nicht möglich.
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
@@ -97,13 +91,13 @@
 # 4. Sprintmeeting (15/07/2020)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### David Siegmund:
 ##### Bearbeitet
-* [...]
+* **[A.1.2.1]:**  Einbindung der SSL-Bibliotheken erfolgreich.
 ##### Geplant
-* [...]
+* **[A.1.2.1]:** Downloader als eigene Klasse implementieren.
+* **[A.1.2.2]:** UI zum Interagieren mit Downloader impl.
 ##### Aufgetretene Probleme (optional)
-* [...]
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
@@ -131,15 +125,17 @@
 # 5. Sprintmeeting (22/07/2020)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### David Siegmund:
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+* **[A.1.2.1]:** Downloader als eigene Klasse implementiert.
+* **[A.1.2.2]:** UI zum Interagieren mit Downloader impl.
+* **[A.1.4.1]** Jüngstes Datum wird aus dem Datensatz ausgelesen.
+* **[A.1.4.2]** Label mit letztem Stand wird im MainWindow angezeigt.
+
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* **A.1.1.1**: Erstellung eines GUI-Fenster zur eingabe der URL ***(Abhängigkeiten: nicht vorhanden)
+* **A.1.1.2**:  Methode zum Überschreiben der Default-URL ***(Abhängigkeiten: A.1.1.1)
 ##### Aufgetretene Probleme (optional)
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
@@ -176,7 +172,7 @@
 # 6. Sprintmeeting (29/07/2020)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### David Siegmund:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -215,15 +211,13 @@
 # 7. Sprintmeeting (5/08/2020)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### David Siegmund
 ##### Bearbeitet
-* [A.1.1.1]
-* [A.1.1.2]
+* [...]
 ##### Geplant
-* [A.1.1.3]
-* [A.1.1.4]
+* [...]
 ##### Aufgetretene Probleme (optional)
-* [Optional können hier aufgetretene Probleme beschrieben werden.]
+* [...]
 
 ### Bisso-Bi-Ela Joseph Loic:
 ##### Bearbeitet
@@ -255,7 +249,7 @@
 # 8. Sprintmeeting (12/08/2020)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### David Siegmund:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -283,7 +277,7 @@
 # 9. Sprintmeeting (19/08/2020)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### David Siegmund:
 ##### Bearbeitet
 * [...]
 ##### Geplant
@@ -315,9 +309,10 @@
 # 10. Sprintmeeting (26/08/2020)
 ## Anwesende Gruppenmitglieder 
 
-### [Vorname Nachname]:
+### David Siegmund:
 ##### Bearbeitet
-* [...]
+* **A.1.1.1**: Erstellung eines GUI-Fenster zur eingabe der URL 
+* **A.1.1.2**  Methide zum Überschreiben der Default-URL 
 ##### Geplant
 * [...]
 ##### Aufgetretene Probleme (optional)
